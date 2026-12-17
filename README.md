@@ -21,11 +21,11 @@ Nous hybridons **conseil stratégique** et **réalisation technique** pour dépl
 ## Les derniers articles sur notre blog
 
 <!-- BLOG-POSTS-LIST:START -->
+- [Agents IA sous pression : l&#39;étude qui mesure leurs mensonges](https://www.lvlup.fr/blog/agentdecept-agent-ia-verification)
 - [Coût d&#39;un logiciel sur mesure](https://www.lvlup.fr/blog/cout-logiciel-sur-mesure)
 - [Amélioration continue de l&#39;IA : on corrige le système](https://www.lvlup.fr/blog/amelioration-continue-ia-corriger-le-systeme)
 - [Nouveaux modèles : GPT6 Sol et Luna, Grok 4.7, Opus 5.5](https://www.lvlup.fr/blog/nouveaux-modeles-22-sept-2026)
 - [JEV](https://www.lvlup.fr/blog/typesafe-jev)
-- [Sécuriser une application web : les leçons des hacks du service public](https://www.lvlup.fr/blog/securite-web)
 <!-- BLOG-POSTS-LIST:END -->
 
 <br />
